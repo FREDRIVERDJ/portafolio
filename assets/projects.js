@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   Alfredo Ríos · AI Product Builder — DATOS de proyectos y stack
+   Alfredo Ríos · Desarrollador Full Stack — DATOS de proyectos y stack
 
    👉  PARA AÑADIR UN PROYECTO NUEVO:
        copia un bloque de PROJECTS, cámbiale los datos y luego corre
@@ -217,6 +217,7 @@ function cardHTML(p, i) {
       <h3 class="card__title">${p.name} ${ICON_ARROW}</h3>
       <p class="card__desc">${p.description}</p>
       <div class="card__tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join('')}</div>
+      <p class="card__role mono">Mi rol · Desarrollo full stack</p>
       <div class="card__foot">
         <span class="card__url">${prettyUrl(p.url)}</span>
         <span class="card__go">Visitar ${ICON_ARROW}</span>
@@ -236,6 +237,7 @@ function featuredHTML() {
       <h3 class="card__title">${p.name} ${ICON_ARROW}</h3>
       <p class="card__desc">${p.description}</p>
       <div class="card__tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join('')}</div>
+      <p class="card__role mono">Mi rol · Desarrollo full stack</p>
       <div class="card__foot">
         <span class="card__url">${prettyUrl(p.url)}</span>
         <span class="card__go">Visitar ${ICON_ARROW}</span>

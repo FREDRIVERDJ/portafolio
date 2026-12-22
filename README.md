@@ -1,7 +1,9 @@
-# Alfredo · Vibe Coder — Índice de proyectos
+# Alfredo Ríos · Desarrollador Full Stack — Portafolio de proyectos
 
 Página estática (sin build, sin dependencias) que reúne todos los sitios y
-plataformas que he puesto en producción. Pensada para desplegar en Netlify.
+plataformas que he desarrollado para terceros (los productos pertenecen a sus
+titulares; mi rol es el de desarrollador full stack, con desarrollo asistido
+por IA). Pensada para desplegar en Netlify.
 
 ## Estructura
 

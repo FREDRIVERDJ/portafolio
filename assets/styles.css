@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   Alfredo · Vibe Coder — índice de proyectos
+   Alfredo Ríos · Desarrollador Full Stack — portafolio de proyectos
    Sistema de diseño: dark deeptech, acento tricromático
    ══════════════════════════════════════════════════════════════ */
 
@@ -418,6 +418,21 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   color: var(--text-dim); background: rgba(255,255,255,.04); border: 1px solid var(--line);
 }
 
+.card__role {
+  font-size: .66rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--text-dim); margin-bottom: .9rem;
+}
+.notice {
+  max-width: 78ch; margin: -1rem 0 2.4rem; padding: 1rem 1.2rem;
+  border: 1px solid var(--line); border-left: 2px solid var(--cyan);
+  border-radius: 12px; background: var(--surface);
+  color: var(--text-soft); font-size: .95rem; line-height: 1.6;
+}
+.notice strong { color: var(--text); font-weight: 600; }
+.notice__tag {
+  display: block; font-size: .66rem; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--cyan); margin-bottom: .35rem;
+}
 .card__foot {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding-top: 1rem; border-top: 1px solid var(--line);

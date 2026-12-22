@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   Alfredo · Vibe Coder — interacciones de la página
+   Alfredo Ríos · Desarrollador Full Stack — interacciones de la página
    Los datos viven en assets/projects.js. Las tarjetas ya vienen
    escritas en index.html (tools/build.js); aquí solo se redibujan
    si el HTML quedó desactualizado respecto a PROJECTS.
